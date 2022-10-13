@@ -1,6 +1,6 @@
 Welcome to the TheSoftwareDesignCompany wiki!
 
-
+----Miguel----
 1.	Dashboard
 2.	View Site
 3.	Posts
@@ -8,6 +8,8 @@ Welcome to the TheSoftwareDesignCompany wiki!
 3.2	Scheduled
 3.3	Published
 4.	Pages
+
+-----Nestor-----
 5.	Tags
 6.	Members
 7.	Settings
